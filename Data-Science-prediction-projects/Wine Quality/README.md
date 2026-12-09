@@ -39,7 +39,8 @@ Key Findings:
   <img src="https://raw.githubusercontent.com/Junazidomi/Data-Science/refs/heads/main/Data-Science-prediction-projects/Wine%20Quality/Picture/Heatmap.png" width="500"/>
 
   Insight:
-  
+
+  Based on the results of the Heatmap of Numerical Features visualization, it was found that several variables exhibit a fairly strong positive correlation: Citric Acid Density (0.68) and Total Sulfur Dioxide with Sulfur Dioxide (0.66). Meanwhile, there is a variable with a strong negative correlation: pH and Quality, with a correlation coefficient of -0.69. This indicates that as the pH value increases, the Quality value tends to decrease.
   
 - Histogram of Numerical Feature
 
