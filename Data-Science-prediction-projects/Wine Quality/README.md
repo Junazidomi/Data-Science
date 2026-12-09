@@ -2,13 +2,14 @@
 
 ## Business Understanding
 
+### Background
 
-## Purpose
+### Purpose
 
 The purpose of this project is to develop a predictive model capable of estimating wine quality based on the characteristics and specifications contained in the dataset. This model is expected to help consumers obtain information about wine quality, which they can use as a basis for selecting wines that align with their preferences and needs.
 
 
-## Data Understandings
+### Data Understandings
 
 This dataset contains information about various types of wine and their chemical charateristics, such as pH, density, alcohol content, and other parameters related to wine quality. This dataset is used to train machine learning models to predict or classify wine quality based on these charateristics. [Dataset](https://www.kaggle.com/datasets/yasserh/wine-quality-dataset)
 
